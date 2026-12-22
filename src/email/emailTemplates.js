@@ -218,7 +218,7 @@ export const emailTemplates = {
         </div>
         <div class="field-box">
           <div class="f-label">Phone Number</div>
-          <div class="f-val"><a href="tel:${lead.phone}" style="color: #FF5C00; text-decoration: none;">${lead.phone || '(555) 349-8821'}</a></div>
+          <div class="f-val"><a href="tel:${lead.phone}" style="color: #FF5C00; text-decoration: none;">${lead.phone || 'N/A'}</a></div>
         </div>
       </div>
       <div class="field-box" style="margin-top: 12px;">
@@ -364,8 +364,7 @@ export const emailTemplates = {
 
       <p style="margin-top: 24px; font-size: 13px; color: #94A3B8;">
         Have questions or need to adjust your schedule? Contact our team directly at 
-        <a href="mailto:admin@freshleads.com" style="color: #FF5C00; font-weight: 700;">admin@freshleads.com</a>, or call 
-        <a href="tel:9036905969" style="color: #FF5C00; font-weight: 700;">(903) 690-5969</a>.
+        <a href="mailto:admin@freshleads.com" style="color: #FF5C00; font-weight: 700;">admin@freshleads.com</a>.
       </p>
     </div>
     <div class="footer">

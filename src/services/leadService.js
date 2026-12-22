@@ -116,7 +116,7 @@ export const sampleLeads = [
   {
     id: "9842",
     homeownerName: "Matt (Verified Property Owner)",
-    phone: "(816) 429-1213",
+    phone: "Verified (Hidden for Privacy)",
     address: "1213 NW Lone Dr, Grain Valley, MO 64029",
     appointmentTime: "Friday at 4:00 PM CST",
     carrier: "USAA (Confirmed Active Policy)",
@@ -154,7 +154,7 @@ export const sampleLeads = [
   {
     id: "9847",
     homeownerName: "James & Ms. Hewitt (Verified Property Owners)",
-    phone: "(318) 555-0149",
+    phone: "Verified (Hidden for Privacy)",
     address: "1602 Success St, Shreveport, LA 71102",
     appointmentTime: "Today at 6:00 PM CST",
     carrier: "GEICO (Confirmed Active Policy)",

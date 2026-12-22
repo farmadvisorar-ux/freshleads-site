@@ -70,14 +70,6 @@ export default function PaymentConfirmation({ onNavigateHome }) {
               FreshLeads<span className="text-fresh-orange">.llc</span>
             </span>
           </button>
-
-          <a
-            href="tel:9036905969"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-fresh-card border border-fresh-border hover:border-fresh-orange text-xs font-bold text-white transition-all"
-          >
-            <Phone className="w-3.5 h-3.5 text-fresh-orange" />
-            <span>(903) 690-5969</span>
-          </a>
         </div>
 
         {/* Confirmation Banner */}
@@ -256,7 +248,7 @@ export default function PaymentConfirmation({ onNavigateHome }) {
                       type="tel"
                       name="customerPhone"
                       required
-                      placeholder="(555) 000-0000"
+                      placeholder="Enter your mobile number"
                       value={formData.customerPhone}
                       onChange={handleInputChange}
                       className="w-full pl-10 pr-4 py-3 bg-fresh-dark border border-fresh-border rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-fresh-orange text-sm font-medium"
@@ -317,7 +309,7 @@ export default function PaymentConfirmation({ onNavigateHome }) {
         {/* Footer Support Info */}
         <div className="text-center text-xs text-slate-500 space-y-1 pb-8">
           <div>FreshLeads.llc • Operations & Client Success Desk</div>
-          <div>Need direct assistance? Call <a href="tel:9036905969" className="text-fresh-orange underline">(903) 690-5969</a> or email <a href="mailto:admin@freshleads.com" className="text-fresh-orange underline">admin@freshleads.com</a></div>
+          <div>Need direct assistance? Email <a href="mailto:admin@freshleads.com" className="text-fresh-orange underline">admin@freshleads.com</a></div>
         </div>
 
       </div>

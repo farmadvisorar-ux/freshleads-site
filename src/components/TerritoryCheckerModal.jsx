@@ -132,15 +132,6 @@ export default function TerritoryCheckerModal({
             /* Short Single-Step Form */
             <form onSubmit={handleSubmit} className="space-y-4">
               
-              {/* Direct Call Banner */}
-              <div className="flex items-center justify-between px-3.5 py-2 bg-fresh-dark/90 border border-fresh-border rounded-xl text-xs">
-                <span className="text-slate-400">Need immediate help?</span>
-                <a href="tel:9036905969" className="flex items-center gap-1.5 text-fresh-orange hover:text-white font-extrabold transition-colors">
-                  <Phone className="w-3.5 h-3.5" />
-                  <span>Call (903) 690-5969</span>
-                </a>
-              </div>
-
               {/* Desired Appointment Volume Banner */}
               <div className="px-4 py-3 bg-fresh-dark border border-fresh-border rounded-xl">
                 <div className="flex items-center justify-between mb-1.5">
@@ -232,7 +223,7 @@ export default function TerritoryCheckerModal({
                       type="tel"
                       name="phone"
                       required
-                      placeholder="e.g. (903) 690-5969"
+                      placeholder="Enter your phone number"
                       value={formData.phone}
                       onChange={handleInputChange}
                       className="w-full pl-10 pr-3 py-2.5 bg-fresh-dark border border-fresh-border rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-fresh-orange text-sm font-medium"

@@ -137,7 +137,7 @@ export default function SmsOptIn({ onNavigateHome, onNavigateToPrivacy, onNaviga
               {/* Terms Reminder */}
               <div className="text-xs text-slate-400 max-w-md mx-auto leading-relaxed space-y-1">
                 <p>• You can opt out at any time by texting <strong className="text-white">STOP</strong> to any message.</p>
-                <p>• Need help? Text <strong className="text-white">HELP</strong>, email <a href="mailto:admin@freshleads.com" className="text-fresh-orange underline">admin@freshleads.com</a>, or call our team directly at <a href="tel:9036905969" className="text-white font-bold hover:text-fresh-orange underline">(903) 690-5969</a>.</p>
+                <p>• Need help? Text <strong className="text-white">HELP</strong> or email <a href="mailto:admin@freshleads.com" className="text-fresh-orange underline">admin@freshleads.com</a>.</p>
               </div>
 
               <div className="pt-2">
@@ -208,7 +208,7 @@ export default function SmsOptIn({ onNavigateHome, onNavigateToPrivacy, onNaviga
                       type="tel"
                       name="mobilePhone"
                       required
-                      placeholder="e.g. (903) 690-5969"
+                      placeholder="Enter your mobile number"
                       value={formData.mobilePhone}
                       onChange={handleChange}
                       className="w-full pl-10 pr-4 py-3 bg-fresh-dark border border-fresh-border rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-fresh-orange text-sm font-medium"
@@ -311,7 +311,7 @@ export default function SmsOptIn({ onNavigateHome, onNavigateToPrivacy, onNaviga
                   <div className="space-y-1">
                     <strong className="text-sky-400 block font-bold">3. Help & Support (HELP)</strong>
                     <p className="text-[11px] text-slate-400 leading-relaxed">
-                      Reply <strong className="text-white">HELP</strong> for help, email <a href="mailto:admin@freshleads.com" className="text-fresh-orange underline">admin@freshleads.com</a>, or call <a href="tel:9036905969" className="text-white font-bold hover:text-fresh-orange underline">(903) 690-5969</a>.
+                      Reply <strong className="text-white">HELP</strong> for help or email <a href="mailto:admin@freshleads.com" className="text-fresh-orange underline">admin@freshleads.com</a>.
                     </p>
                   </div>
                 </div>
